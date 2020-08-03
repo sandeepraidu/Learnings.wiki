@@ -22,13 +22,28 @@ Docket logs -f "Actual Conatiner-id"
 	
 ### To list all Running Containers & All those are exited/stoped	
 Docker Container ls & docker container ls -a
+
 	
 ### To list all Downloaded Docker images in local	
 Docker Images
+
 	
 ### To Stop Container	
 Docker Container stop "Actual Conatiner-id"
+
+
+
+### Build Docker File
+	Go to project location 
+	docker build -t sandeepraidu/hello-world-rest-api:dockerfile3 .
+	docker run -p 8080:8080 -d  sandeepraidu/hello-world-rest-api:dockerfile3
+
+
 	
+### push image to Docker Hub	
+docker login
+docker push sandeepraidu/hello-world-rest-api:dockerfile3
+
 
 
 
