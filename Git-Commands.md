@@ -10,10 +10,10 @@
   git remote add origin git@github.com:sandeepraidu/Training.git
 
 ### To create a new branch
-    git branch branchname ( to create a new branch)
+    git branch branchname 
 
 ### To move to specific branch 
-    git checkout branchname (to go to that specific branch)
+    git checkout branchname 
 
   git add . or git add *
 
