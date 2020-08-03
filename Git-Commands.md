@@ -1,26 +1,26 @@
-Basic Git commands for Daily use
+# Basic Git commands for Daily use
 
-git init
+  git init
 
-git status
+  git status
 
-Git config --list 
+  Git config --list 
 
-$git remote add origin git@github.com:sandeepraidu/Training.git
+  git remote add origin git@github.com:sandeepraidu/Training.git
 
-git branch branch name ( to create a new branch)
+  git branch branch name ( to create a new branch)
 
-git checkout branch name (to go to that specific branch)
+  git checkout branch name (to go to that specific branch)
 
-git add . or git add *
+  git add . or git add *
 
-git commit -m "This is my first Commit"
+  git commit -m "This is my first Commit"
 
-git push  origin Secondary  or git push -u origin Secondary
+  git push  origin Secondary  or git push -u origin Secondary
 
-Create a Pull request in Devops and Merge changes to Master
+  Create a Pull request in Devops and Merge changes to Master
 
-git pull origin Secondary ( To pull latest code into secondary branch)
+  git pull origin Secondary ( To pull latest code into secondary branch)
 
-git rm  file name
-git commit -m "removed the file"
+  git rm  file name
+  git commit -m "removed the file"
