@@ -1,4 +1,4 @@
-
+* * 
 # Docker Commands:
 
 **Run a Docker image from a docker hub and from a Repository **
