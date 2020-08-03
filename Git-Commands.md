@@ -1,6 +1,7 @@
 # Basic Git commands for Daily use
 
-  git init
+### Initialize repo
+    git init
 
   git status
 
@@ -8,9 +9,11 @@
 
   git remote add origin git@github.com:sandeepraidu/Training.git
 
-  git branch branch name ( to create a new branch)
+### To create a new branch
+    git branch branchname ( to create a new branch)
 
-  git checkout branch name (to go to that specific branch)
+### To move to specific branch 
+    git checkout branchname (to go to that specific branch)
 
   git add . or git add *
 
@@ -22,5 +25,6 @@
 
   git pull origin Secondary ( To pull latest code into secondary branch)
 
-  git rm  file name
-  git commit -m "removed the file"
+### To remove a file from git
+    git rm  file name
+    git commit -m "removed the file"
