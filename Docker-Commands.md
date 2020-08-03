@@ -2,34 +2,34 @@
 # Docker Commands:
 
 ### Run a Docker image from a docker hub and from a Docker hub Repository 
-docker run -p 5000:5000 sandeepraidu/todo-rest-api-h2:1.0.0.RELEASE
+    docker run -p 5000:5000 sandeepraidu/todo-rest-api-h2:1.0.0.RELEASE
 
 ### How to login to Docker from CMD
-cmd> Docker login 
-username: Docker hub user name
-Password : Docker hub password
+    cmd> Docker login 
+    username: Docker hub user name
+    Password : Docker hub password
 
 
 ### Run a Docker container in detached mode to run multiple containers	
-docker run -p 5000:5000 -d sandeepraidu/todo-rest-api-h2:1.0.0.RELEASE
+    docker run -p 5000:5000 -d sandeepraidu/todo-rest-api-h2:1.0.0.RELEASE
 	
 ### Look at the Docket Container logs	
-Docker logs "Actual Container-id"
+    Docker logs "Actual Container-id"
 	
 ### Look at the Docket Container logs and Tail when its running 	
-Docket logs -f "Actual Container-id"
+    Docket logs -f "Actual Container-id"
 	
 	
 ### To list all Running Containers & All those are exited/stopped	
-Docker Container ls & docker container ls -a
+    Docker Container ls & docker container ls -a
 
 	
 ### To list all Downloaded Docker images in local	
-Docker Images
+    Docker Images
 
 	
 ### To Stop Container	
-Docker Container stop "Actual Container-id"
+    Docker Container stop "Actual Container-id"
 
 
 
@@ -42,9 +42,9 @@ Docker Container stop "Actual Container-id"
 	
 ### push image to Docker Hub	
 
-pre-req Create a Dockerhub Repo
-docker login
-docker push sandeepraidu/hello-world-rest-api:0.0.1.version
+     pre-req Create a Dockerhub Repo
+     docker login
+     docker push sandeepraidu/hello-world-rest-api:0.0.1.version
 
 
 ### Push image to AZURE Container Registry
