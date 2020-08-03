@@ -10,17 +10,17 @@ username: Docker hub user name
 Password : Docker hub password
 
 
-### Run a Docker conatiner in detached mode to run multiple containers	
-docker run -p 5000:5000 -d in28min/todo-rest-api-h2:1.0.0.RELEASE
+### Run a Docker container in detached mode to run multiple containers	
+docker run -p 5000:5000 -d sandeepraidu/todo-rest-api-h2:1.0.0.RELEASE
 	
 ### Look at the Docket Container logs	
-Docker logs "Actual Conatiner-id"
+Docker logs "Actual Container-id"
 	
 ### Look at the Docket Container logs and Tail when its running 	
-Docket logs -f "Actual Conatiner-id"
+Docket logs -f "Actual Container-id"
 	
 	
-### To list all Running Containers & All those are exited/stoped	
+### To list all Running Containers & All those are exited/stopped	
 Docker Container ls & docker container ls -a
 
 	
@@ -29,7 +29,7 @@ Docker Images
 
 	
 ### To Stop Container	
-Docker Container stop "Actual Conatiner-id"
+Docker Container stop "Actual Container-id"
 
 
 
