@@ -41,11 +41,22 @@ Docker Container stop "Actual Container-id"
 
 	
 ### push image to Docker Hub	
+
+pre-req Create a Dockerhub Repo
 docker login
-docker push sandeepraidu/hello-world-rest-api:dockerfile3
+docker push sandeepraidu/hello-world-rest-api:0.0.1.version
 
 
+### Push image to AZURE Container Registry
 
+pre-req Create a Registry 
+
+Docker login LoginServername
+username
+password
+
+docker tag hello-world <login-server>/hello-world:v1
+docker push <login-server>/hello-world:v1
 
 
 
