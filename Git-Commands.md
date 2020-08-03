@@ -1,3 +1,5 @@
+Basic Git commands for Daily use
+
 git init
 
 git status
@@ -6,9 +8,9 @@ Git config --list
 
 $git remote add origin git@github.com:sandeepraidu/Training.git
 
-git branch branchname ( to create a new branch)
+git branch branch name ( to create a new branch)
 
-git checkout branchname (to go to that specific branch)
+git checkout branch name (to go to that specific branch)
 
 git add . or git add *
 
