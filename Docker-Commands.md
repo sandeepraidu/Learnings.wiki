@@ -51,12 +51,12 @@ docker push sandeepraidu/hello-world-rest-api:0.0.1.version
 
 pre-req Create a Registry 
 
-Docker login LoginServername
-username
-password
+     Docker login LoginServername
+     username
+     password
 
-docker tag hello-world <login-server>/hello-world:v1
-docker push <login-server>/hello-world:v1
+     docker tag hello-world <login-server>/hello-world:v1
+     docker push <login-server>/hello-world:v1
 
 
 
