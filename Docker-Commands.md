@@ -63,10 +63,10 @@ pre-req Create a Registry
 # Sample DockerFile for Python Azure function app
 
 
-### FROM mcr.microsoft.com/azure-functions/python:3.0-python3.6
-### ENV host:logger:consoleLoggingMode=always
-### COPY . /home/site/wwwroot
-### RUN cd /home/site/wwwroot && pip install -r requirements.txt
+   ### FROM mcr.microsoft.com/azure-functions/python:3.0-python3.6
+   ### ENV host:logger:consoleLoggingMode=always
+   ### COPY . /home/site/wwwroot
+   ### RUN cd /home/site/wwwroot && pip install -r requirements.txt
 
 
 
