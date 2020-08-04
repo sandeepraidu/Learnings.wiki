@@ -23,9 +23,16 @@
 ### To list all Running Containers & All those are exited/stopped	
     Docker Container ls & docker container ls -a
 
+
+
 	
 ### To list all Downloaded Docker images in local	
     Docker Images
+
+
+### How to remove docker image
+    docker rm ID_or_Name ID_or_Name
+
 
 	
 ### To Stop Container	
