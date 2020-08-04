@@ -31,7 +31,7 @@
 
 
 ### How to remove docker image
-    docker rm ID_or_Name ID_or_Name
+    docker rmi image image-id
 
 
 	
