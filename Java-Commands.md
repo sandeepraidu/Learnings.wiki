@@ -1,5 +1,5 @@
 
-
+Java --version
 
 How to run individual jars from backend
 
