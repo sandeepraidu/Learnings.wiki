@@ -2,7 +2,7 @@
 # Docker Commands:
 
 ### Run a Docker image from a docker hub and from a Docker hub Repository 
-    docker run -p 5000:5000 sandeepraidu/todo-rest-api-h2:1.0.0.RELEASE
+    cmd>docker run -p 5000:5000 sandeepraidu/todo-rest-api-h2:1.0.0.RELEASE
 
 ### How to login to Docker from CMD
     cmd> Docker login 
@@ -10,60 +10,61 @@
     Password : Docker hub password
 
 
-### Run a Docker container in detached mode to run multiple containers	
-    docker run -p 5000:5000 -d sandeepraidu/todo-rest-api-h2:1.0.0.RELEASE
+### Run a Docker container in detached mode to run multiple containers	( EXAMPLE:sandeepraidu/todo-rest-api-h2 is image name
+    cmd>docker run -p 5000:5000 -d sandeepraidu/todo-rest-api-h2:1.0.0.RELEASE
+    ( EXAMPLE:sandeepraidu/todo-rest-api-h2 is image name and 1.0.0.RELEASE is the Tag)
 	
-### Look at the Docket Container logs	
-    Docker logs "Actual Container-id"
+### Look at the Docker Container logs	
+    cmd>Docker logs "Actual Container-id"
 	
-### Look at the Docket Container logs and Tail when its running 	
-    Docket logs -f "Actual Container-id"
+### Look at the Docker Container logs and Tail when its running 	
+    cmd>Docker logs -f "Actual Container-id"
 	
 	
 ### To list all Running Containers & All those are exited/stopped	
-    Docker Container ls & docker container ls -a
+    cmd>Docker Container ls & docker container ls -a
 
 
 
 	
 ### To list all Downloaded Docker images in local	
-    Docker Images
+    cmd>Docker Images
 
 
 ### How to remove docker image
-    docker rmi image image-id
+    cmd>docker rmi image image-id
 
 
 	
 ### To Stop Container	
-    Docker Container stop "Actual Container-id"
+    cmd>Docker Container stop "Actual Container-id"
 
 
 
 ### Build Docker File
-	Go to project location 
-	docker build -t sandeepraidu/hello-world-rest-api:dockerfile3 .
-	docker run -p 8080:8080 -d  sandeepraidu/hello-world-rest-api:dockerfile3
+	cmd>Go to project location 
+	cmd>docker build -t sandeepraidu/hello-world-rest-api:1.0.0.RELEASE .
+	cmd>docker run -p 8080:8080 -d  sandeepraidu/hello-world-rest-api:1.0.0.RELEASE
 
 
 	
 ### push image to Docker Hub	
 
      pre-req Create a Dockerhub Repo
-     docker login
-     docker push sandeepraidu/hello-world-rest-api:0.0.1.version
+     cmd>docker login
+     cmd>docker push sandeepraidu/hello-world-rest-api:1.0.0.RELEASE
 
 
 ### Push image to AZURE Container Registry
 
 pre-req Create a Registry 
 
-     Docker login LoginServername
-     username
-     password
+     cmd>Docker login LoginServername
+     cmd>username
+     cmd>password
 
-     docker tag hello-world <login-server>/hello-world:v1
-     docker push <login-server>/hello-world:v1
+    cmd> docker tag hello-world <login-server>/hello-world:v1
+     cmd>docker push <login-server>/hello-world:v1
 
 
 
