@@ -4,19 +4,19 @@ CI-CD Templates
 
 Refere this for better understanding: https://github.com/in28minutes/deploy-spring-boot-to-azure/tree/master/01-hello-world-rest-api
 
-   Step1 : create a package in target location
+     Step1 : create a package in target location
 
-   step2: Make Sure the following plugins are in the Pom in order to deploy to Azure
+     step2: Make Sure the following plugins are in the Pom in order to deploy to Azure
 
-   Step3: Plugin Initial Configuration
-    <plugin>
-	<groupId>com.microsoft.azure</groupId>
-	<artifactId>azure-webapp-maven-plugin</artifactId>
-	<version>1.7.0</version>
-    </plugin>
+      Step3: Plugin Initial Configuration
+        <plugin>
+	     <groupId>com.microsoft.azure</groupId>
+	     <artifactId>azure-webapp-maven-plugin</artifactId>
+	     <version>1.7.0</version>
+        </plugin>
 
-     Step4: Navigate to project location
-     Step5: cmd>mvn azure-webapp:config
+      Step4: Navigate to project location
+      Step5: cmd>mvn azure-webapp:config
 
 
       Step6: plugin Final Configuration
@@ -48,11 +48,9 @@ Refere this for better understanding: https://github.com/in28minutes/deploy-spri
 				</configuration>
 			</plugin>
 
-          Step7 : cmd> az --version
+          Step7: cmd> az --version
           step8: cmd > az login
-
-
-          st3p9: cmd> mvn azure-webapp:deploy
+          step9: cmd> mvn azure-webapp:deploy
 
 
 
