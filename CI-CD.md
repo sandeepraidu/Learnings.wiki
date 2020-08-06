@@ -4,22 +4,22 @@ CI-CD Templates
 
 Refere this for better understanding: https://github.com/in28minutes/deploy-spring-boot-to-azure/tree/master/01-hello-world-rest-api
 
-     Step1 : create a package in target location
+     Step 1 : create a package in target location
 
-     step2: Make Sure the following plugins are in the Pom in order to deploy to Azure
+     step 2: Make Sure the following plugins are in the Pom in order to deploy to Azure
 
-      Step3: Plugin Initial Configuration
+      Step 3: Plugin Initial Configuration
         <plugin>
 	     <groupId>com.microsoft.azure</groupId>
 	     <artifactId>azure-webapp-maven-plugin</artifactId>
 	     <version>1.7.0</version>
         </plugin>
 
-      Step4: Navigate to project location
-      Step5: cmd>mvn azure-webapp:config
+      Step 4: Navigate to project location
+      Step 5: cmd>mvn azure-webapp:config
 
 
-      Step6: plugin Final Configuration
+      Step 6: plugin Final Configuration for Jar
 			<plugin>
 				<groupId>com.microsoft.azure</groupId>
 				<artifactId>azure-webapp-maven-plugin</artifactId>
@@ -48,9 +48,41 @@ Refere this for better understanding: https://github.com/in28minutes/deploy-spri
 				</configuration>
 			</plugin>
 
-          Step7: cmd> az --version
-          step8: cmd > az login
-          step9: cmd> mvn azure-webapp:deploy
+###            Step 7: plugin Final Configuration for WAR ( Run time got changed and port also not included)
+
+                        Plugin Final Configuration
+			<plugin>
+				<groupId>com.microsoft.azure</groupId>
+				<artifactId>azure-webapp-maven-plugin</artifactId>
+				<version>1.7.0</version>
+				<configuration>
+					<schemaVersion>V2</schemaVersion>
+					<resourceGroup>todo-web-application-h2-rg</resourceGroup>
+					<appName>todo-web-application-h2-in28minutes</appName>
+					<pricingTier>B1</pricingTier>
+					<region>westeurope</region>
+					<runtime>
+						<os>windows</os>
+						<javaVersion>11</javaVersion>
+						<webContainer>tomcat 9.0</webContainer>
+					</runtime>
+					<deployment>
+						<resources>
+							<resource>
+								<directory>${project.basedir}/target</directory>
+								<includes>
+									<include>*.war</include>
+								</includes>
+							</resource>
+						</resources>
+					</deployment>
+				</configuration>
+			</plugin>
+
+
+          Step 7: cmd> az --version
+          step 8: cmd > az login
+          step 9: cmd> mvn azure-webapp:deploy
 
 
 ### CI-CD For Java Web Apps Build and Deploy in the Same time:
