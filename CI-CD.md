@@ -105,7 +105,7 @@ Refere this for better understanding: https://github.com/in28minutes/deploy-spri
         it provides a port 4200
         Run application on Port on localhost 
 
-        How to Deploy React to Azure application From Local Machine 
+        How to Deploy React to Azure web app From Local Machine 
         Step 1: Go to project location for front end
         Step 2: npm run build  ( This is going to create package for Production)
         In a packaged format for example its usually under Build Folder
