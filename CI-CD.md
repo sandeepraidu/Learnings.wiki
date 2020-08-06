@@ -108,9 +108,12 @@ Refere this for better understanding: https://github.com/in28minutes/deploy-spri
         How to Deploy React to Azure application From Local Machine 
         Step 1: Go to project location for front end
         Step 2: npm run build  ( This is going to create package for Production)
-        In a packaged format for example 
+        In a packaged format for example its usually under Build Folder
         https://user-images.githubusercontent.com/48413770/89540922-50a7f300-d7c3-11ea-83db-3fb115bd9606.png
-        
+
+
+         Local machine we can run the following command to add react application to Back end Application 
+         https://user-images.githubusercontent.com/48413770/89541369-e6438280-d7c3-11ea-913a-ae73ce4f5965.png
 
 
 
