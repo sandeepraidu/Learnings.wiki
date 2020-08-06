@@ -49,6 +49,7 @@ Refere this for better understanding: https://github.com/in28minutes/deploy-spri
 			</plugin>
 
 ###            Step 7: plugin Final Configuration for WAR ( Run time got changed and port also not included)
+                Refer tor better understanding https://github.com/in28minutes/deploy-spring-boot-to-azure/tree/master/02-todo-web-application-h2   
 
                         Plugin Final Configuration
 			<plugin>
@@ -99,10 +100,19 @@ Refere this for better understanding: https://github.com/in28minutes/deploy-spri
         How to run React application on Local machine
 
         Step 1: Go to project location
-        Step2: npm install
-        step3: npm start
-provide port 4200
-Run application on Pport 
+        Step 2: npm install
+        step 3: npm start
+        it provides a port 4200
+        Run application on Port on localhost 
+
+        How to Deploy React to Azure application From Local Machine 
+        Step 1: Go to project location for front end
+        Step 2: npm run build  ( This is going to create package for Production)
+        In a packaged format for example 
+        https://user-images.githubusercontent.com/48413770/89540922-50a7f300-d7c3-11ea-83db-3fb115bd9606.png
+        
+
+
 
 
 Azure CI-CD for Docker container
