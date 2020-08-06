@@ -1,6 +1,6 @@
 CI-CD Templates
 
-### Azure CI-CD fir Java Jar application:
+### Azure CI-CD fir Java Jar application Deploying App to Web Apps from local Machine
 
 Refere this for better understanding: https://github.com/in28minutes/deploy-spring-boot-to-azure/tree/master/01-hello-world-rest-api
 
