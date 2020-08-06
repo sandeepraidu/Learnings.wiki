@@ -1,7 +1,7 @@
 ### Ports listening in a domain:
-    netstat -an |find /i "listening"
+    CMD>netstat -an |find /i "listening"
 
-### check connection using port and ip
+### check connection using port and ip ( install telnet from windows- Google how to install telnet) 
     telnet> open ip port
 
 
