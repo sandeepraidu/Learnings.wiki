@@ -1,6 +1,64 @@
 CI-CD Templates
 
-Azure CI-CD fir Java Jar application:
+### Azure CI-CD fir Java Jar application:
+
+Refere this for better understanding: https://github.com/in28minutes/deploy-spring-boot-to-azure/tree/master/01-hello-world-rest-api
+
+   Step1 : create a package in target location
+
+   step2: Make Sure the following plugins are in the Pom in order to deploy to Azure
+
+   Step3: Plugin Initial Configuration
+    <plugin>
+	<groupId>com.microsoft.azure</groupId>
+	<artifactId>azure-webapp-maven-plugin</artifactId>
+	<version>1.7.0</version>
+    </plugin>
+
+     Step4: Navigate to project location
+     Step5: cmd>mvn azure-webapp:config
+
+
+      Step6: plugin Final Configuration
+			<plugin>
+				<groupId>com.microsoft.azure</groupId>
+				<artifactId>azure-webapp-maven-plugin</artifactId>
+				<version>1.7.0</version>
+				<configuration>
+					<schemaVersion>V2</schemaVersion>
+					<resourceGroup>todo-web-application-h2-rg</resourceGroup>
+					<appName>todo-web-application-h2-in28minutes</appName>
+					<pricingTier>B1</pricingTier>
+					<region>westeurope</region>
+					<runtime>
+						<os>windows</os>
+						<javaVersion>11</javaVersion>
+						<webContainer>tomcat 9.0</webContainer>
+					</runtime>
+					<deployment>
+						<resources>
+							<resource>
+								<directory>${project.basedir}/target</directory>
+								<includes>
+									<include>*.war</include>
+								</includes>
+							</resource>
+						</resources>
+					</deployment>
+				</configuration>
+			</plugin>
+
+          Step7 : cmd> az --version
+          step8: cmd > az login
+
+
+          st3p9: cmd> mvn azure-webapp:deploy
+
+
+
+
+
+
 
 
 Azure CI-CD for Docker container
