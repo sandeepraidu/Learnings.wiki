@@ -94,7 +94,15 @@ Refere this for better understanding: https://github.com/in28minutes/deploy-spri
 
 
 
+### CI-CD For React Application
 
+        How to run React application on Local machine
+
+        Step 1: Go to project location
+        Step2: npm install
+        step3: npm start
+provide port 4200
+Run application on Pport 
 
 
 Azure CI-CD for Docker container
