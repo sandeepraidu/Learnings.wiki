@@ -57,7 +57,7 @@ Refere this for better understanding: https://github.com/in28minutes/deploy-spri
 
       Step1: Create Maven build and deploy Task and Make no changes to the  task 
 
-      ![image](https://user-images.githubusercontent.com/48413770/89537647-3ec45100-d7bf-11ea-8b64-e619519fc7b7.png)
+      https://user-images.githubusercontent.com/48413770/89537647-3ec45100-d7bf-11ea-8b64-e619519fc7b7.png
 
 
 
