@@ -15,8 +15,9 @@ Labels
 Kubectl
 
 ### Pods
-    Pod can contain multiple Containers and it has Unique Ip address , All the containers in the pods Share resources of the pods	
-All the Containers with in Pod can talk to each other.	
+    Pod can contain multiple Containers and it has Unique Ip address , 
+    All the containers in the pods Share resources of the pods	
+    All the Containers with in Pod can talk to each other.	
 
 
 Selectors
