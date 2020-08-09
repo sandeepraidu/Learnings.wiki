@@ -49,6 +49,9 @@ https://github.com/in28minutes/kubernetes-crash-course
 ### Selectors
 
 ### Load Balancer
+    There are two type of Load Balancers Internal and external
+
+
 
 
 
