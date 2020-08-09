@@ -35,16 +35,20 @@ https://github.com/in28minutes/kubernetes-crash-course
 ### Kubectl
 
 	
-Deployment.yaml
-Config.yml   - learn 
-ingress.yml  - learn 
+### Deployment.yaml
+
+### Config.yml   - learn 
+
+### ingress.yml  - learn 
 
 
-Services
-Labels
+### Services
 
-Selectors
-Load Balancer
+### Labels
+
+### Selectors
+
+### Load Balancer
 
 
 
