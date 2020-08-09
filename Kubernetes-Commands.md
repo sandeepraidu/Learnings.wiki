@@ -18,6 +18,15 @@ Kubernestes
     All the Containers with in Pod can talk to each other.	
 
 
+
+### Kubernetes deployment Example:
+
+    Kind are of Two Types: Deployment and Service
+    Deployment has a Name , It tells how many Replicas , It Contains POD information like what is the Container , it has a Strategy Deployment Strategy 
+    Service is Basically has Load Balancer and Ports
+
+
+
 ### Replica Set
     it Make Sure a specific number of pods are running at a given Time
 
