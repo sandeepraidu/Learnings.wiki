@@ -22,7 +22,8 @@ Kubernestes
 ### Kubernetes deployment Example:
 
     Kind are of Two Types: Deployment and Service
-    Deployment has a Name , It tells how many Replicas , It Contains POD information like what is the Container , it has a Strategy Deployment Strategy 
+    Deployment has a Name , It tells how many Replicas,It Contains POD information like what is the Container , 
+               it has a Strategy Deployment Strategy.
     Service is Basically has Load Balancer and Ports
 
 
