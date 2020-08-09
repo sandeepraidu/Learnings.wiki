@@ -29,17 +29,23 @@ https://github.com/in28minutes/kubernetes-crash-course
     Service is Basically has Load Balancer and Ports
 
 
-
 ### Replica Set
     it Make Sure a specific number of pods are running at a given Time
 
+### Kubectl
+
 	
 Deployment.yaml
+Config.yml   - learn 
+ingress.yml  - learn 
+
+
 Services
 Labels
-Kubectl
+
 Selectors
 Load Balancer
+
 
 
 ### Commands:
