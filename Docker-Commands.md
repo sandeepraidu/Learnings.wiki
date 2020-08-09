@@ -30,6 +30,9 @@
 ### To list all Downloaded Docker images in local	
     cmd>Docker Images
 
+### How to download docker image
+    Docker pull sandeepraid/image:tag
+
 
 ### How to remove docker image
     cmd>docker rmi image image-id
