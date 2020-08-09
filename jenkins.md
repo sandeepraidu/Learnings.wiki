@@ -15,3 +15,9 @@
     java -jar jenkins.war --httpPort=9090
 
 
+### install Jenkins CLI
+     Download CLI from here http://localhost:8080/cli/
+     Go to CLI location
+     java -jar jenkins-cli.jar -s http://localhost:8080 -auth username:password
+
+
