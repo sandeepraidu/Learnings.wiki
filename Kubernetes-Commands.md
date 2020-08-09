@@ -59,8 +59,17 @@ https://github.com/in28minutes/kubernetes-crash-course
     kubectl get deployment
     kubectl get service
 
+
+### How to create deployment
+
+    kubectl create deployment hello-world-rest-api --image=in28min/hello-world-rest-api:0.0.1.RELEASE
+    kubectl expose deployment hello-world-rest-api --type=LoadBalancer --port=8080
+
+
 ### How to increase number of pods 	
     kubectl scale deployment hello-world-rest-api --replicas=3
+
+
 
 
 
