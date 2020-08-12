@@ -1,6 +1,6 @@
 ### IAC: Infrastructure as Code
       Provisioning of infrastructure using machine readable Configuration Files. 
-      You write and execute the code to define, deploy, update, and destroy your infrastructure
+      You write and execute the code to Build,define, deploy, update,Version and destroy your infrastructure
 
 ### Alternative to terraform
 
