@@ -50,6 +50,7 @@
 
         This chapter has the configuration file attached as a resource. 
         Please ensure you have a GitHub account and attach the URL for your account.
+        upload customscript to storage account where you will be running the powershell script
 
         In the GitHub account , create a repository and add a file named install_web.sh1 that has the following contents
         apt-get update -y && apt-get upgrade -y
