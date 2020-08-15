@@ -43,6 +43,10 @@
       You cannot delete Data Disks before detaching from VM 
 
 
+### Azure Backup
+    1) VM ->Backup->Create A Azure recovery service -> Back up policy Daily  or Back up now .
+       you can restore Files , Entire Vm , Restore Data disk from various Recovery points
+
 
 
 
