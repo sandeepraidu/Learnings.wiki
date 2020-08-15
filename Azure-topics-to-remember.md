@@ -56,7 +56,15 @@
     delete recovery Service  - Cannot delete recovery Service without deleting all backups
 
 
-### Azure Disaster Recovery 
+### Azure Disaster Recovery or Azure Site Recovery:
+     Look at Below image for details
+
+     https://user-images.githubusercontent.com/48413770/90322823-9c267380-df1e-11ea-8a5a-a8649085b3d9.png
+
+     Vm is target not created. When you perform a Fail over depending on Retention points you choose VM are created in target Region
+     usually replication is done in different region .
+     Continue replication occurs through Cache Storage. So a Cache storage is required for the process
+
     
 
 
