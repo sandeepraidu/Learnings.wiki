@@ -51,6 +51,10 @@
     Even if you delete a backup it stays for 14 days in-order to delete that immediately Change the Security settings
     Recovery Service vault -> Properties -> Security Settings -> Soft delete disable 
 
+    Stop backup
+    delete backup
+    delete recovery Service  - Cannot delete recovery Service without deleting all backups
+
 
 
 
