@@ -47,6 +47,10 @@
     1) VM ->Backup->Create A Azure recovery service -> Back up policy Daily  or Back up now .
        you can restore Files , Entire Vm , Restore Data disk from various Recovery points
 
+### Soft Delete 
+    Even if you delete a backup it stays for 14 days in-order to delete that immediately Change the Security settings
+    Recovery Service vault -> Properties -> Security Settings -> Soft delete disable 
+
 
 
 
