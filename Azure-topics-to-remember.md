@@ -16,6 +16,8 @@
     OS disk - Where underlying OS is present premium SSD
     Temp disk - When you stop your VM - Content within Teamp data disk gets deleted 
 
+    Ultra Disks,Premium SSD, Standard SSD, Standard HDD  ( -> costs,iops , throughput)
+
 ### Types of Data Disks: 
     unmanaged Data disks and Managed Data Disks:
 
