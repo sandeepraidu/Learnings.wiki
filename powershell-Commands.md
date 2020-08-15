@@ -26,3 +26,19 @@
     $vm = Get-AzVM -Name $machinename -ResourceGroupName $resourcegroup
     $vm = Add-AzVMDataDisk -VM $vm -Name $dataDiskName -CreateOption Attach -ManagedDiskId $dataDisk01.Id -Lun 1
     Update-AzVM -VM $vm -ResourceGroupName $resourcegroup
+
+
+
+
+### Please create a new file as "InstallIIS.ps1" and place the following commands in the file
+
+    import-module servermanager
+    add-windowsfeature web-server -includeallsubfeature
+
+     you can install custom script extension on VM - Max execution time is 90  min
+     Note : the custom Script needs to be on the Storage Account
+      Create a Storage Account
+      upload custom Script
+      Go to Vm 
+      Go to extension -> custom Script -> Select the script from storage account . Above is to install IIS on windows without logging into Windows.
+ 
