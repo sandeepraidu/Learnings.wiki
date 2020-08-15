@@ -29,13 +29,19 @@
     Log into VM -> Server Manager -> File and storage Services -> Disks-> Right click on the Disk -> Initialize the Disk -> Create New volume
 
     When Selecting a VM - It has Limitation on how many Data disks it can Have So Make sure to select proper Data Disk size for a VM 
+    Can attach same disk to multiple Vm's
 
 ### Data Disk Snaphots:
     
      Can create Snapshot of Datadisk from a vm and Attach it to another VM Data disk as Snapshot. Thus The data residing on VM machine can be replicated
      in Multiple vm's
      Go to Data Disks to create Snapshots.
-     Go to VM->Data Disks -> To attach or create new datadisks or datadisks snapshots.
+     Go to VM->Data Disks -> To attach or create new  datadisks snapshots.
+     Snapshots are available to VM'S in same region
+
+### Data disks Detachment:
+      You cannot delete Data Disks before detaching from VM 
+
 
 
 
