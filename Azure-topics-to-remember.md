@@ -24,6 +24,12 @@
     Unmanaged Datadisks: Need to use Storage Account to Manage our own Disks
     Managed Disks: Recommended and 99.9999% Availability and Managed by Azure 
 
+### New disk Creation 
+    Add data disks to your VM in Azure
+    Log into VM -> Server Manager -> File and storage Services -> Disks-> Right click on the Disk -> Initialize the Disk -> Create New volume
+
+    When Selecting a VM - It has Limitation on how many Data disks it can Have So Make sure to select proper Data Disk size for a VM 
+
 
 
 
