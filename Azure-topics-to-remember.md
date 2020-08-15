@@ -9,3 +9,20 @@
     To have a name to your Machine - Provide a DNS name under public ip Configurations to access publicly 
     DNS names remains unchanged even after you stop your VM - Only public ip gets changed.
 
+
+Data Disks:
+
+By Default when creating a VM os disk and temp disks are created. 
+OS disk - Where underlying OS is present premium SSD
+Temp disk - When you stop your VM - Content within Teamp data disk gets deleted 
+
+Data Disks: 
+unmanaged Data disks and Managed Data Disks:
+
+Unmanaged Datadisks: Need to use Storage Account to Manage our own Disks
+Managed Disks: Recommended and 99.9999% Availability and Managed by Azure 
+
+
+
+
+
