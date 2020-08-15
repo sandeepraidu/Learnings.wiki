@@ -10,3 +10,6 @@
 
     sudo apt-get update 
     sudo apt-get install nginx
+
+### On windows you can install IIS to make it as webserver 
+    Server Manager and choose roles and select option as webserver
