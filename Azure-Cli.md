@@ -3,4 +3,6 @@
     Sing into azure 
 
 ### get all resource groups from centralus
-     Az group list --query "[location=='centralus']"
+     az group list --query "[?location=='centralus']"
+
+
