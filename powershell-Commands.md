@@ -9,4 +9,6 @@
 
 ### PowerShell command for quickly creating a virtual machine
 
-New-AzVm -ResourceGroupName azuredemo -Name backupvm -Location CentralUS -Image win2016datacenter -Credential (Get-Credential
+    New-AzVm -ResourceGroupName azuredemo -Name backupvm -Location CentralUS -Image win2016datacenter -Credential (Get-Credential)
+
+    After you execute the command it asks for User name and password on FLY
