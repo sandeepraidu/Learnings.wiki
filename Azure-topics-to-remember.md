@@ -30,6 +30,13 @@
 
     When Selecting a VM - It has Limitation on how many Data disks it can Have So Make sure to select proper Data Disk size for a VM 
 
+### Data Disk Snaphots:
+    
+     Can create Snapshot of Datadisk from a vm and Attach it to another VM Data disk as Snapshot. Thus The data residing on VM machine can be replicated
+     in Multiple vm's
+     Go to Data Disks to create Snapshots.
+     Go to CM->Data Disks -> To attach or create new datadisks or datadisks snapshots.
+
 
 
 
