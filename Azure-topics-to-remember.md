@@ -12,11 +12,11 @@
 
 ### Data Disks:
 
-    ## By Default when creating a VM os disk and temp disks are created. 
+    By Default when creating a VM os disk and temp disks are created. 
     OS disk - Where underlying OS is present premium SSD
     Temp disk - When you stop your VM - Content within Teamp data disk gets deleted 
 
-### Data Disks: 
+### Types of Data Disks: 
     unmanaged Data disks and Managed Data Disks:
 
     Unmanaged Datadisks: Need to use Storage Account to Manage our own Disks
