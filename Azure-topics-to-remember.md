@@ -1,6 +1,6 @@
-### Virtutal Machines:
+### Virtual Machines:
 
-    VM is associated to a NIC 
+    VM is associated to a NIC ( Network interface Card) 
     NIC is associated to Public ip and Private ip .
     VM is not directly Associated to ip address 
     Can attach NIC to a different VM 
