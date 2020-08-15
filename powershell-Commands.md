@@ -37,7 +37,7 @@
 
      you can install custom script extension on VM - Max execution time is 90  min
      Note : the custom Script needs to be on the Storage Account
-      Create a Storage Account
+      Create a Storage Account or github
       upload custom Script
       Go to Vm 
       Go to extension -> custom Script -> Select the script from storage account . Above is to install IIS on windows without logging into Windows.
