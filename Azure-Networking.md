@@ -40,3 +40,9 @@
     Now if you ping the virtual machine, you should get a response
 
 
+### Application Security Groups 👍 
+
+    VM1 , VM2 . VM3 Tied  to application Security Groups
+
+    Nsg -> rule Application Security as Source and Destination as Any thing like Database.
+        So the traffic is limited to  vms with in application Security group to Destination like database
