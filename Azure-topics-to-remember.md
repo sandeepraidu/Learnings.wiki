@@ -92,6 +92,11 @@
          So to delete the availability set, you can first delete the virtual machines linked to the availability set and then go ahead and delete the 
          availability set.
     
+### Azure Virtual Scale Sets
+
+    The Service allows you to create and Manage a group of identical virtual Machines
+    can be placed behind load balancer to distribute traffic
+    vm increases and decreases on demand  it provides redundancy and improved performance / Auto scaling 
 
 
 
