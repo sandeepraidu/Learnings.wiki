@@ -107,3 +107,10 @@
    Using Availability Zones, you can be guaranteed an availability of 99.99% for your virtual machines. You need to ensure that you have 2 or more 
    virtual machines running across multiple availability zones.
 
+
+### Virtual Machine Image 
+    When you create an Image out of VM - You can no longer use VM
+
+### proximity placement groups
+    Place Vm's in a proximity placements groups So to avoid latency - placing vm on different availability zones close to each other 
+
