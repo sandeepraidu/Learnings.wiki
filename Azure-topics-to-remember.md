@@ -100,5 +100,10 @@
 
 
 
+### Review on Availability Zones
 
+   This features help provides better availability for your application by protecting them from datacenter failures.
+   Each zone comprises of one or more data centers that has independent power, cooling, and networking
+   Using Availability Zones, you can be guaranteed an availability of 99.99% for your virtual machines. You need to ensure that you have 2 or more 
+   virtual machines running across multiple availability zones.
 
