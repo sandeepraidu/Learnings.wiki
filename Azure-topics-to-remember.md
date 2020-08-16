@@ -85,7 +85,7 @@
     https://user-images.githubusercontent.com/48413770/90324327-e31e6400-df32-11ea-9dcc-9ca16a01c44b.png
     https://user-images.githubusercontent.com/48413770/90324369-840d1f00-df33-11ea-9586-c0b84f307215.png
 
-###    2. What happens if we try to delete the availability set as it is?
+###  What happens if we try to delete the availability set as it is?
 
          we first have to ensure no virtual machine is associated with the availability set
          So to delete the availability set, you can first delete the virtual machines linked to the availability set and then go ahead and delete the 
