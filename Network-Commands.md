@@ -18,7 +18,8 @@
 ### A record		
     A record is the Main DNS Record- has the Address  Domain name -> Ip address.
 ### NS record 	
-    Name Server Record Name Server  record -  This is used by top level domain servers like .com to direct traffic to the DNS Server that contacts DNS 
+    Name Server Record Name Server  record -  
+    This is used by top level domain servers like .com to direct traffic to the DNS Server that contacts DNS 
     records
 ### SOA Record	
      Start of Authority	N ame of the Server that supplied Data for the Zone
