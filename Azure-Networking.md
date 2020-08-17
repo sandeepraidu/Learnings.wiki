@@ -46,3 +46,12 @@
 
     Nsg -> rule Application Security as Source and Destination as Any thing like Database.
         So the traffic is limited to  vms with in application Security group to Destination like database
+
+
+### Load balancer and Application gateway
+
+     Layer 4 and later 7 
+
+
+### Vnet Peering 
+
