@@ -44,7 +44,10 @@
    id_rsa
    id_rsa.pub
 
-copy files from Master to Remote from .ssh location where we generated the ssk-keys 
-ssh-copy-id remotehostusername@remotehostname
+   copy files from Master to Remote from .ssh location where we generated the ssk-keys 
+   ssh-copy-id remotehostusername@remotehostname
+   add remote hostnames on Masternode along with username or else it gets connected to root user
+   root@W1840678:/etc/ansible# vi hosts
+   root@W1840678:/etc/ansible# ansible all -m ping
 
 
