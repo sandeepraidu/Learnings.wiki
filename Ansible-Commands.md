@@ -29,3 +29,22 @@
 ### Simple test the Configuration by running : 
     ansible all -m ping 
 
+
+### Establish password Less Authentication between Master Node and Remote Nodes:
+
+    vi etc/ssh/sshd_config 
+    Make Sure password Authentication in Enabled to Yes 
+
+   Master Node:
+   ssh-keygen
+   enter 
+   enter
+   ls root/.ssh/
+   Two files get created.
+   id_rsa
+   id_rsa.pub
+
+copy files from Master to Remote from .ssh location where we generated the ssk-keys 
+ssh-copy-id remotehostusername@remotehostname
+
+
