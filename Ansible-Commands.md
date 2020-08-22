@@ -9,13 +9,23 @@
     - ansible --version
 
 
-Master Node : Where we run the Ansible commands 
-Remote Node : to which we execute the Ansible Commands
+### Master Node : 
+    Where we run the Ansible commands 
+### Remote Node : 
+    to which we execute the Ansible Commands
 
-etc/ansible:
-You can find Ansible.cfg , hosts , roles 
+### etc/ansible:
+     You can find Ansible.cfg , hosts , roles 
 
-Inventory:  You have All your Ip address 
-Ansible.cfg : you have all Passwords to connect to Remote Server
+### Inventory:  
+     You have All your Ip address , FQDN 
+### Ansible.cfg : 
+    you have all Passwords to connect to Remote Server
 
+### Authentication to remote Server:
+    1) Pass Authentication
+    2) Password-less Authentication ( This is with SSH keys)
+
+### Simple test the Configuration by running : 
+    ansible all -m ping 
 
