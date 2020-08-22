@@ -51,3 +51,11 @@
    root@W1840678:/etc/ansible# ansible all -m ping
 
 
+### Copy All ansible default Hosts and ansible.cfg file from default to your own location 
+
+    47  mkdir my_ansible_prod
+    49  cd my_ansible_prod/
+    50  ls
+    51  sudo  cp -r /etc/ansible/* .
+    52  ls
+    53  ls -ltr
