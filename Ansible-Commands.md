@@ -83,3 +83,11 @@
     ansible 10.0.1.2 -m ping 
     ansible group1 -m ping
     ansible groupofgroup -m ping
+
+
+### Ansible.cfg file proority 
+
+    1) enviroment variable on linux ansible_config
+    2) Current directory where you are running ansible
+    3) File present in home directory 
+   4) file present in etc/ansible/ansible.cfg - Default ansible location 
