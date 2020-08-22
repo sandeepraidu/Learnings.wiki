@@ -62,3 +62,24 @@
 
 ### Disable hostkeycheckig
     host_key_checking in asinble.cfg make it to false
+
+
+
+### Inventory:  Groups and groups of groups 
+
+    [group1]
+    10.0.1.2
+    10.2.3.0
+
+    [group2]
+    10.2.55.6
+    10.2.44.6
+    10.2.3.4.
+
+    [groupofgroups]:children
+    group1
+    group2
+
+    ansible 10.0.1.2 -m ping 
+    ansible group1 -m ping
+    ansible groupofgroup -m ping
