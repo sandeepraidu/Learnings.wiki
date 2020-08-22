@@ -18,3 +18,22 @@
 
     sudo apt-get install - stress
     sudo stress --cpu 70
+
+### Look at contents in a file
+
+    cat ansible.cfg  | head -20
+
+### Copy files from another folder to current folder
+
+     cp -r /etc/ansible/* .
+
+### SSH into s Server
+    ssh hostname@ip
+
+### Look at all commands
+     History 
+
+### Create a user and password for user 
+
+    useradd somerandomusername
+    passwd someramomusername
