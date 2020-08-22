@@ -37,3 +37,11 @@
 
     useradd somerandomusername
     passwd someramomusername
+
+
+### look for a specific variable in a file
+
+    cat ansible.cfg | grep -i host_key
+
+### search for a word in vi 
+    / AND Search for word
