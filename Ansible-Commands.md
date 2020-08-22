@@ -59,3 +59,6 @@
     51  sudo  cp -r /etc/ansible/* .
     52  ls
     53  ls -ltr
+
+### Disable hostkeycheckig
+    host_key_checking in asinble.cfg make it to false
