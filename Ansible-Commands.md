@@ -3,7 +3,19 @@
     The follow commands will be used during the installation process:
      You can simple copy and paste these line from this place.
     - Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux
+      Open Microsoft store and install ubuntu App
     - sudo apt-add-repository ppa:ansible/ansible
     - sudo apt-get install ansible
     - ansible --version
+
+
+Master Node : Where we run the Ansible commands 
+Remote Node : to which we execute the Ansible Commands
+
+etc/ansible:
+You can find Ansible.cfg , hosts , roles 
+
+Inventory:  You have All your Ip address 
+Ansible.cfg : you have all Passwords to connect to Remote Server
+
 
