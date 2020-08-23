@@ -82,7 +82,7 @@
 
     ansible 10.0.1.2 -m ping 
     ansible group1 -m ping
-    ansible groupofgroup -m ping
+    **ansible groupofgroup -m ping**
 
 
 ### Ansible.cfg file priority 
@@ -94,7 +94,7 @@
 
 ### Simple Ansible Ad-hoc command:
 
-    ansible [-i prod_inv]  server_name:group1:group2 -m module [-a argument_value]
+  **  ansible [-i prod_inv]  server_name:group1:group2 -m module [-a argument_value]**
 
 
 ### How Ansible Works ?
@@ -107,14 +107,15 @@
       Anisble is a Agent-less Archt
  
       Ansible executes task on Managaed Nodes parallely but you can make it as serial by
-      keeping forks = 1 in ansible.cfg
+      keeping **forks = 1** in ansible.cfg
 
 
 ### Adhoc Commands:
-Copy a file from local ansible server to remote Server 
-     ansible all -m copy -a "src=./hosts dest=/tmp"
-Copy a file from local ansible server to remote Server with backup of previous file
-     ansible all -m copy -a "src=./hosts dest=/tmp backup=y"
+    **Copy** a file from local ansible server to remote Server 
+       ansible all -m copy -a "src=./hosts dest=/tmp"
 
-Fetch file from remote Server to local machine
-      ansible all -m fetch -a "src=/home/ansadmin/demo.txt dest=./demo/"
+    ** Copy **a file from local ansible server to remote Server with backup of previous file
+        ansible all -m copy -a "src=./hosts dest=/tmp backup=y"
+
+    **Fetch **file from remote Server to local machine
+         ansible all -m fetch -a "src=/home/ansadmin/demo.txt dest=./demo/{:investory_hostname}}_demo.txt flat=yes"
