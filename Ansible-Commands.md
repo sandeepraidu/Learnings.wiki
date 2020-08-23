@@ -150,10 +150,10 @@
     https://www.youtube.com/watch?v=RIKI2AMCiK0&list=PL2qzCKTbjutIyQAe3GglWISLnLTQLGm7e&index=20
 
 
-Dynamic Inventory:
- if the ip's are not static and keeps changing after you restart the server we need to go with Dynamic Inventory 
- Dyanamic investory are already there for public cloud check out Ansible docs 
- https://www.youtube.com/watch?v=ZpAMGn-ZNkQ&list=PL2qzCKTbjutIyQAe3GglWISLnLTQLGm7e&index=22
+### Dynamic Inventory:
+      if the ip's are not static and keeps changing after you restart the server we need to go with Dynamic Inventory 
+       Dyanamic investory are already there for public cloud check out Ansible docs 
+         https://www.youtube.com/watch?v=ZpAMGn-ZNkQ&list=PL2qzCKTbjutIyQAe3GglWISLnLTQLGm7e&index=22
 
 ### When ever you start a Server - it doesn't have SSH keys for password less Authentication 
     So best practice is to create a base image with Default ansible user name/password along with sharing keys from  master to remote with roor 
