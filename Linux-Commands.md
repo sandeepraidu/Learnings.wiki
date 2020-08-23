@@ -1,3 +1,6 @@
+SUDO  -- Run a command with root previlages
+SUDO SU --- to change username from root to a particular user that has root permissions.
+
 ### Find ip address on a Linux machine. Any of Below commands will work.
 
      ip route get 1.2.3.4 | awk '{print $7}'
