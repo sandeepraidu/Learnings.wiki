@@ -1,5 +1,11 @@
-SUDO  -- Run a command with root previlages
-SUDO SU --- to change username from root to a particular user that has root permissions.
+### SUDO  -- 
+     Run a command with root previlages
+### SUDO SU --- 
+     to change username from root to a particular user that has root permissions.
+
+### System modules 
+    Linux YUM 
+    Ubuntu/debian apt
 
 ### Find ip address on a Linux machine. Any of Below commands will work.
 
