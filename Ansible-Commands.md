@@ -118,4 +118,4 @@
         ansible all -m copy -a "src=./hosts dest=/tmp backup=y"
 
     **Fetch **file from remote Server to local machine
-         ansible all -m fetch -a "src=/home/ansadmin/demo.txt dest=./demo/{:investory_hostname}}_demo.txt flat=yes"
+         ansible all -m fetch -a "src=/home/ansadmin/demo.txt dest=./demo/{{investory_hostname}}_demo.txt flat=yes"
