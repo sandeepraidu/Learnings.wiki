@@ -95,3 +95,16 @@
 ### Simple Ansible Ad-hoc command:
 
     ansible [-i prod_inv]  server_name:group1:group2 -m module [-a argument_value]
+
+
+### How Ansible Works ?
+
+      ANSIBLE_KEEP_REMOTE_FILES=1
+      Home Directory it creates .ansible file with temp folder which has the python script that is being executed on the Remote Machine based on the
+      module defined in the adhoc/paybook.
+
+      Ansible follows Push Mech
+      Anisble is a Agent-less Archt
+ 
+      Ansible executes task on Managaed Nodes parallely but you can make it as serial by
+      keeping forks = 1 in ansible.cfg
