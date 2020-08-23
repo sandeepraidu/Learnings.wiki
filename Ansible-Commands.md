@@ -127,3 +127,10 @@
        ansible db -m file -a "path=/tmp/hello.text state=absent" --------------- delete a file
        ansible db -m file -a "path=/tmp/hello.text state=directory" ------------  create directory 
        ansible db -m file -a "path=/etc/hello.text state=touch" -b  ------------ to run a command as SUDO/root privileges  
+
+
+### Install packages on Linux machine 
+
+    ansible db -m yum -a "name=git/httpd state=latest"
+    ansible db -m yum -a "name=git state=present"
+    ansible db -m yum -a "name=git state=absent"
