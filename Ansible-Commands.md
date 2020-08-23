@@ -131,6 +131,16 @@
 
 ### Install packages on Linux machine 
 
+    For linux
     ansible db -m yum -a "name=git/httpd state=latest" -b    install package 
     ansible db -m yum -a "name=git state=present" -b
     ansible db -m yum -a "name=git state=absent" -b  delete package 
+
+    For Ubuntu/debian 
+    ansible db -m apt -a "name=git/httpd state=latest" -b    install package 
+    ansible db -m apt -a "name=git state=present" -b
+    ansible db -m apt -a "name=git state=absent" -b  delete package 
+
+### Ansible facts to gather information about remote nodes  we use SETUP module 
+    ansible all -m setup 
+    ansible all -m "filter=ansible_mounts"
