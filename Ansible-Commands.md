@@ -85,9 +85,9 @@
     ansible groupofgroup -m ping
 
 
-### Ansible.cfg file proority 
+### Ansible.cfg file priority 
 
-    1) enviroment variable on linux ansible_config
+    1) environment variable on linux ansible_config
     2) Current directory where you are running ansible
     3) File present in home directory 
     4) file present in etc/ansible/ansible.cfg - Default ansible location 
