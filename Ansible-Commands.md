@@ -108,3 +108,10 @@
  
       Ansible executes task on Managaed Nodes parallely but you can make it as serial by
       keeping forks = 1 in ansible.cfg
+
+
+### Adhoc Commands:
+     ### Copy a file from local ansible server to remote Server 
+     ansible all -m copy -a "src=./hosts dest=/tmp"
+     ### Copy a file from local ansible server to remote Server with backup of previous file
+     ansible all -m copy -a "src=./hosts dest=/tmp backup=y"
