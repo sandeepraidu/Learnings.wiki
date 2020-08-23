@@ -144,3 +144,7 @@
 ### Ansible facts to gather information about remote nodes  we use SETUP module 
     ansible all -m setup 
     ansible all -m "filter=ansible_mounts"
+
+### Custom Facts:
+     To collect facts about different package versions like git httpd etc 
+    https://www.youtube.com/watch?v=RIKI2AMCiK0&list=PL2qzCKTbjutIyQAe3GglWISLnLTQLGm7e&index=20
