@@ -111,7 +111,10 @@
 
 
 ### Adhoc Commands:
-     ### Copy a file from local ansible server to remote Server 
+Copy a file from local ansible server to remote Server 
      ansible all -m copy -a "src=./hosts dest=/tmp"
-     ### Copy a file from local ansible server to remote Server with backup of previous file
+Copy a file from local ansible server to remote Server with backup of previous file
      ansible all -m copy -a "src=./hosts dest=/tmp backup=y"
+
+Fetch file from remote Server to local machine
+      ansible all -m fetch -a "src=/home/ansadmin/demo.txt dest=./demo/"
