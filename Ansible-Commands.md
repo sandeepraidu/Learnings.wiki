@@ -90,4 +90,8 @@
     1) enviroment variable on linux ansible_config
     2) Current directory where you are running ansible
     3) File present in home directory 
-   4) file present in etc/ansible/ansible.cfg - Default ansible location 
+    4) file present in etc/ansible/ansible.cfg - Default ansible location 
+
+### Simple Ansible Ad-hoc command:
+
+    ansible [-i prod_inv]  server_name:group1:group2 -m module [-a argument_value]
