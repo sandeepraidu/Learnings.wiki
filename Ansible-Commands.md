@@ -119,3 +119,11 @@
 
     **Fetch **file from remote Server to local machine
          ansible all -m fetch -a "src=/home/ansadmin/demo.txt dest=./demo/{{investory_hostname}}_demo.txt flat=yes"
+
+File : Creat a file in a particular location 
+
+ ansible db -m file -a "path=/tmp/hello.text state=touch" ------------ Create a file 
+ ansible db -m file -a "path=/tmp/hello.text state=touch mode='0777'" --------------- create with permission 
+ ansible db -m file -a "path=/tmp/hello.text state=absent" --------------- delete a file
+ ansible db -m file -a "path=/tmp/hello.text state=directory" ------------  create directory 
+ ansible db -m file -a "path=/etc/hello.text state=touch" -b  ------------ to run a command as SUDO/root privileges  
