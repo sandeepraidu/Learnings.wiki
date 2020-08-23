@@ -131,6 +131,6 @@
 
 ### Install packages on Linux machine 
 
-    ansible db -m yum -a "name=git/httpd state=latest"
-    ansible db -m yum -a "name=git state=present"
-    ansible db -m yum -a "name=git state=absent"
+    ansible db -m yum -a "name=git/httpd state=latest" -b    install package 
+    ansible db -m yum -a "name=git state=present" -b
+    ansible db -m yum -a "name=git state=absent" -b  delete package 
