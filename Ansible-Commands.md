@@ -159,3 +159,39 @@
     So best practice is to create a base image with Default ansible user name/password along with sharing keys from  master to remote with roor 
     permissions. When ever we are spinning up a new Server spin up with Base image So ansible can recognize 
 
+
+
+### debug module
+    block - block of codes for multiple tasks
+    rescue  - execute the block only if some thing fails 
+    ignore errors  - ignore error and execue blocks 
+    always  - execute  a code always
+
+    gather facts - custom facts , gather facts 
+    hosts
+
+    var 
+    var hosts
+     msg
+     verbosity
+
+
+    task 
+
+    modules
+
+     command  - do ls commnds
+     yum  - package install 
+     apt  - package install
+     file
+     copy  copy from source to remote 
+     fetch - copy from remote to local 
+
+     include
+     import
+     state  -present , absent , installed 
+     when  - when to update  fact="xyz"
+
+
+
+     name : display name
